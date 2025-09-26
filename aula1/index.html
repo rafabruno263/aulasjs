@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        let n1 = Number(prompt("Digite o primeiro número"))
+        let n2 = Number(prompt("Digite o segundo número"))
+        let celsius = Number(prompt("Digite um valor em celsius para converter em Fahrenheit"))
+        // let idade = Number(prompt("Digite sua idade"))
+        // let agua = Number(prompt("Quantos litros de água voce bebe por dia"))
+
+        let soma = n1 + n2
+        let produto = n1 * n2
+        let quociente = n1 / n2
+        let fahrenheit = celsius * 9 / 5 + 32
+        
+        // console.log(`A soma é ${soma}`)
+        // console.log(`O produto é ${produto}`)
+        // console.log(`O quociente é ${quociente}`)
+        // console.log(`Daqui a 5 anos voce tera ${idade + 5} anos`)
+        // console.log(`Em um mês voce bebera ${agua * 30} litros de água`)
+        if (n1 > n2){
+            console.log(`${n1} é maior que ${n2}`)
+        }
+        else if (n1 < n2){
+            console.log(`${n1} é menor que ${n2}`)
+        }
+        else if (n1 = n2){
+            console.log(`${n1} é igual ${n2}`)
+        }
+        console.log(`${celsius} graus celsius em fahrenheit é ${fahrenheit}`)
+
+        if (n1 % 2 == 0){
+            console.log(`${n1} é par`)
+        }
+        else if (n1 % 2 != 0){
+            console.log(`${n1} é impar`)
+        }
+        </script> 
+
+</body>
+</html>
